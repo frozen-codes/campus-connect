@@ -1,0 +1,6 @@
+{
+  "name": "CampusConnect",
+  "description": "College Placement and Internship Management Portal connecting students, recruiters, and placement officers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
